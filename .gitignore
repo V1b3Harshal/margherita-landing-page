@@ -1,0 +1,12 @@
+_inspection/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.*
+chrome-profile*/
+.playwright/
+playwright-report/
+test-results/

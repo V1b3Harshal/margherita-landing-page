@@ -1,0 +1,103 @@
+{
+  "chosenArchetype": "editorial_product",
+  "reasonForArchetype": "Il cliente e una pizzeria da asporto food/local con foto prodotto forti, logo disegnato riconoscibile e una storia visuale unica legata alle margherite disegnate dai clienti. creativeDirection.designArchetype e auto, quindi l'archetipo editorial_product e preferibile a local_practical: telefono, orari e indirizzo servono alla conversione, ma non devono dominare la prima impressione.",
+  "headlineStrategy": "Headline breve, memorabile e legata al segno distintivo del brand: la pizza che fa sorridere Bra. Il testo di supporto chiarisce asporto, impasto semplice, quartiere e invito a entrare nel locale per lasciare il proprio disegno.",
+  "heroLayout": "Hero minimal chiara con logo/nav, headline tipografica grande a sinistra, CTA chiamata e CTA menu, grande fotografia verticale della pizza con margherite a destra. Nessun pannello operativo sopra la piega.",
+  "aboveTheFold": {
+    "primarySignal": "Pizzeria Margherita come locale da asporto riconoscibile, allegro e familiare.",
+    "ctaCount": 2,
+    "ctas": [
+      "Chiama per ordinare",
+      "Sfoglia il menu"
+    ],
+    "excludedFromFold": [
+      "orari completi",
+      "indirizzo dettagliato",
+      "telefono ripetuto come card",
+      "dati fiscali"
+    ]
+  },
+  "selectedContent": [
+    "Foto hero con pizza e margherite",
+    "Logo disegnato",
+    "Estratto reale del menu PDF con I Bombi, pizze classiche, focacce ed extra",
+    "Anteprima/apertura del PDF menu completo",
+    "Foto scatole pizza e pizza da asporto",
+    "Sezione Angoli creativi con immagini sovrapposte dei disegni clienti",
+    "Orari ricavati dall'immagine: lunedi chiuso, martedi-domenica 18:00-22:30",
+    "Telefono, email, indirizzo e social nel blocco finale"
+  ],
+  "deferredContent": [
+    "Recensioni, perche non ci sono testi reali verificati",
+    "Google Maps embed, perche manca URL preciso e l'obiettivo primario e chiamare",
+    "Tutti gli elementi del PDF menu, disponibili nel file completo invece che duplicati in pagina",
+    "Immagine orari, usata solo come fonte dati e non pubblicata"
+  ],
+  "rejectedPatterns": [
+    "Hero scura con overlay generico",
+    "Scheda attivita con telefono, orari e indirizzo sopra la piega",
+    "Sequenza standard hero/about/menu/gallery/contact senza interpretazione",
+    "Dashboard di card operative",
+    "Riutilizzo della stessa immagine in piu sezioni"
+  ],
+  "colorPlan": {
+    "source": "Logo e fotografie reali",
+    "background": "#fff7e8",
+    "ink": "#14110f",
+    "daisyYellow": "#f2b51f",
+    "basilGreen": "#1f6f45",
+    "tomatoRed": "#c94026",
+    "mintWall": "#a7c7a0",
+    "warmWhite": "#fffdf6",
+    "usage": "Base crema calda, testo nero/inchiostro, verde come campo visivo principale, giallo margherita per accenti e CTA, rosso pomodoro per dettagli di menu e hover."
+  },
+  "fontPlan": {
+    "display": "Fraunces",
+    "body": "Nunito Sans",
+    "reason": "Fraunces da una presenza editoriale forte senza sembrare luxury; Nunito Sans mantiene tono familiare, leggibile e leggermente rotondo, coerente con il logo sorridente.",
+    "loading": "Google Fonts CSS API con preconnect e display=swap, solo pesi necessari."
+  },
+  "imagePlan": {
+    "hero": "assets/03-hero-1779017644730-hero.png usata una sola volta come immagine protagonista",
+    "logo": "assets/04-logo-1779017856669-logo.png in header, manifest e footer",
+    "menuProduct": "assets/05-other-1779017952642-cartonipizza.png usata nella sezione menu/asporto",
+    "community": [
+      "assets/06-other-1779017956576-disegniclienti.png",
+      "assets/07-other-1779017960520-disegniclienti2.png"
+    ],
+    "place": "assets/02-gallery-1779018073312-gallery.png usata nel blocco finale per riconoscere il locale",
+    "notPublished": "assets/08-other-1779018048628-orari.png non viene copiato nel sito finale per rispettare la nota interna."
+  },
+  "sectionPlan": [
+    {
+      "id": "hero",
+      "role": "Prima impressione e conversione immediata alla chiamata"
+    },
+    {
+      "id": "menu",
+      "role": "Estratto reale del menu con anteprima PDF e CTA"
+    },
+    {
+      "id": "asporto",
+      "role": "Foto grande del prodotto in scatola, promessa pratica ma calda"
+    },
+    {
+      "id": "angoli-creativi",
+      "role": "Elemento distintivo: famiglie e bambini possono lasciare un disegno della margherita"
+    },
+    {
+      "id": "passa",
+      "role": "Contatti, orari, posizione e social in fondo, con stato apertura discreto"
+    }
+  ],
+  "conversionStrategy": {
+    "primary": "tel:3751477488 come CTA principale ripetuta in hero, menu e blocco finale",
+    "secondary": "Aprire il PDF menu completo per decidere l'ordine prima della chiamata",
+    "tertiary": "Invito a passare in locale e aggiungere il proprio disegno della margherita"
+  },
+  "mobileStrategy": {
+    "layout": "Hero impilata con immagine sopra o sotto il testo in dimensioni controllate, menu mobile accessibile, sezioni a una colonna e PDF con fallback link.",
+    "interactions": "Navigazione mobile con aria-expanded, gallery/community senza autoplay, swipe solo dove utile, scroll motion disattivato con prefers-reduced-motion.",
+    "performance": "Immagini lazy sotto la piega, niente librerie esterne, font limitati."
+  }
+}

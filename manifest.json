@@ -1,0 +1,21 @@
+{
+  "name": "Pizzeria Margherita Bra",
+  "short_name": "Margherita",
+  "description": "Landing statica per Pizzeria Margherita, pizzeria da asporto a Bra.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fff7e8",
+  "theme_color": "#1f6f45",
+  "lang": "it",
+  "categories": ["food", "restaurant", "local-business"],
+  "icons": [
+    {
+      "src": "assets/04-logo-1779017856669-logo.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
