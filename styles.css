@@ -628,6 +628,13 @@ h4 {
   max-width: 590px;
 }
 
+.status-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 .open-status {
   width: fit-content;
   border: 2px solid var(--ink);
@@ -643,6 +650,28 @@ h4 {
 
 .open-status.is-closed {
   background: #ffe1d9;
+}
+
+.maps-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  background: var(--daisy);
+  padding: 10px 14px;
+  font-weight: 900;
+  line-height: 1.1;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 4px 4px 0 rgba(20, 17, 15, 0.16);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.maps-button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 rgba(20, 17, 15, 0.18);
 }
 
 .detail-list {
