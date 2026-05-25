@@ -1,0 +1,4 @@
+# Margherita Landing Page Redirect Rules
+# Define path redirections for Cloudflare Pages here
+# Example:
+# /old-path /new-path 301

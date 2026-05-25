@@ -1,0 +1,7 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "margherita-landing-page"
+pages_build_output_dir = "./dist"
+
+[vars]
+# Set the site's canonical production URL here if deploying from local CLI
+# SITE_URL = "https://margherita-landing-page.pages.dev"

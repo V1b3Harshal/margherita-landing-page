@@ -31,9 +31,24 @@ Font esterni: Google Fonts CSS API con Fraunces e Nunito Sans. Non sono presenti
 
 Orari pubblicati: lunedi chiuso, martedi-domenica 18:00-22:30. La CTA principale usa `tel:+393751477488`.
 
-## Deploy
+## Deploy (Cloudflare Pages)
 
-La cartella `output/` e pronta per hosting statico, incluso GitHub Pages grazie a `.nojekyll`. Prima della pubblicazione sostituire il dominio placeholder `https://pizzeriamargherita-bra.example/` in `index.html`, `robots.txt` e `sitemap.xml` con il dominio definitivo.
+Il progetto è configurato con un sistema di build automatizzato pronto per **Cloudflare Pages** (Free Tier):
+
+1. **Configurazione sul pannello Cloudflare**:
+   - **Framework preset**: `None`
+   - **Build command**: `npm run build`
+   - **Build output directory**: `dist`
+   - **Environment Variables** (Opzionale): Aggiungi `SITE_URL` valorizzato con il tuo dominio reale (es. `https://pizzeriamargherita.it`) per sostituire automaticamente tutti i riferimenti al dominio placeholder in `index.html`, `robots.txt` e `sitemap.xml`. Se non specificato, userà di default `https://margherita-landing-page.pages.dev`.
+
+2. **Sviluppo Locale e Preview**:
+   - Compila il sito localmente: `npm run build`
+   - Avvia l'emulatore locale di Cloudflare Pages (Wrangler): `npm run preview` (servito su `http://localhost:8788`)
+
+3. **Ottimizzazioni incluse**:
+   - `_headers`: Configura automaticamente header di sicurezza di livello enterprise (CSP, XSS Protection, Frameguard) e gestisce la cache a lungo termine degli asset.
+   - `_redirects`: Pronto per inserire reindirizzamenti personalizzati.
+
 
 ## Note privacy
 
