@@ -1,55 +1,65 @@
-# Pizzeria Margherita - landing statica
+# Pizzeria Margherita 🍕
 
-Sito statico HTML/CSS/JS per Pizzeria Margherita, pizzeria da asporto a Bra. La pagina punta a far chiamare il locale, mostra un estratto reale del menu e valorizza l'identita disegnata della margherita.
+> An elegant, responsive static landing page for **Pizzeria Margherita** (Bra, Italy), complete with automated domain replacement compile pipelines and high-security enterprise headers.
 
-## File principali
+---
 
-- `index.html`: landing principale con SEO, Open Graph e dati strutturati.
-- `styles.css`: layout responsive, palette, tipografia, animazioni leggere e reduced motion.
-- `script.js`: menu mobile, stato apertura e motion reveal.
-- `404.html`: pagina errore coerente con il sito.
-- `assets/`: immagini reali e PDF menu usati nel sito.
-- `design-brief.json`, `creative-brief.md`, `generation-review.md`: documentazione della direzione creativa e verifica finale.
+## 🔗 Live Links & Repository
 
-## Come aprire
+*   **Live Deployment URL:** [https://margherita-landing-page.pages.dev](https://margherita-landing-page.pages.dev)
+*   **GitHub Repository:** [https://github.com/V1b3Harshal/margherita-landing-page](https://github.com/V1b3Harshal/margherita-landing-page)
 
-Il sito non richiede build. Apri `output/index.html` nel browser oppure servi la cartella `output/` con un server statico.
+---
 
-## Decisioni distintive
+## 🎯 Project Overview & Creative Focus
 
-1. Hero editoriale chiara con foto pizza/margherite, invece di una scheda con telefono e orari.
-2. Menu sintetico in pagina piu PDF completo incorporato, per guidare rapidamente alla chiamata.
-3. Sezione "Angoli creativi" con foto sovrapposte dei disegni clienti, trasformando una nota del locale in identita visiva.
+This landing page serves as a custom-tailored online presence for Pizzeria Margherita. Unlike standard templated designs, it celebrates the pizzeria's unique community charm by showcasing a dedicated "Creative Corner" containing customer drawings, highlighting authentic menu sections, and emphasizing instant phone-order call-to-actions.
 
-## Asset e font
+### Key Visual & UX Design Decisions:
+*   **Editorial Hero Area:** Features high-quality images of real margherita pizzas rather than generic schedule cards, highlighting culinary authenticity above the fold.
+*   **Real-Time Status Indicator:** Interactive JavaScript calculations that immediately alert visitors if the shop is currently open or closed based on their local time.
+*   **Embedded Menu Hub:** Combines a crisp, clean inline menu showcase with a full embedded/downloadable PDF menu for swift mobile customer ordering.
+*   **Customer Drawing Grid:** An artistic collage displaying customer-drawn margheritas, creating a strong community brand connection.
 
-Sono usati solo asset forniti per il progetto, copiati in `output/assets`. L'immagine degli orari non e pubblicata: e stata usata solo come fonte per trascrivere gli orari.
+---
 
-Font esterni: Google Fonts CSS API con Fraunces e Nunito Sans. Non sono presenti librerie JavaScript o CSS da CDN.
+## 🛠️ Technology Stack & Architecture
 
-## Orari e conversione
+*   **Markup:** Semantic **HTML5** layout optimized for SEO (OpenGraph elements, JSON-LD schema, canonical references).
+*   **Styling:** Responsive **CSS3** utilizing custom layout grids, variables, elegant font pairings (Fraunces and Nunito Sans), smooth micro-interactions, and media selectors for reduced motion preferences.
+*   **Logic:** Native **Vanilla JavaScript** (ES6+) for opening hour calculators, lightweight scroll reveal triggers, and mobile drawer navigations.
+*   **Build Pipeline:** Custom Node.js compiler (`build.js`) that automatically injects real production domains (`SITE_URL`) into HTML anchors, `sitemap.xml`, and `robots.txt` during build.
+*   **Hosting Configuration:** Optimized Cloudflare Pages rules including:
+    *   `_headers`: Enforces strict Content Security Policies (CSP), frameguards, XSS blocks, and high-performance caching.
+    *   `_redirects`: Modular route handles.
 
-Orari pubblicati: lunedi chiuso, martedi-domenica 18:00-22:30. La CTA principale usa `tel:+393751477488`.
+---
 
-## Deploy (Cloudflare Pages)
+## ⚙️ How to Run & Build
 
-Il progetto è configurato con un sistema di build automatizzato pronto per **Cloudflare Pages** (Free Tier):
+### Local Preview
+Open `index.html` directly in your browser or run a lightweight static file server in the project directory.
 
-1. **Configurazione sul pannello Cloudflare**:
-   - **Framework preset**: `None`
-   - **Build command**: `npm run build`
-   - **Build output directory**: `dist`
-   - **Environment Variables** (Opzionale): Aggiungi `SITE_URL` valorizzato con il tuo dominio reale (es. `https://pizzeriamargherita.it`) per sostituire automaticamente tutti i riferimenti al dominio placeholder in `index.html`, `robots.txt` e `sitemap.xml`. Se non specificato, userà di default `https://margherita-landing-page.pages.dev`.
+### Build and Test Locally
+1. Install development dependencies:
+   ```bash
+   npm install
+   ```
+2. Build the distribution bundle:
+   ```bash
+   npm run build
+   ```
+   *This compiles the application and outputs fully prepared assets to the `/dist` directory.*
+3. Run the local Wrangler emulator to test headers and redirects:
+   ```bash
+   npm run preview
+   ```
 
-2. **Sviluppo Locale e Preview**:
-   - Compila il sito localmente: `npm run build`
-   - Avvia l'emulatore locale di Cloudflare Pages (Wrangler): `npm run preview` (servito su `http://localhost:8788`)
+---
 
-3. **Ottimizzazioni incluse**:
-   - `_headers`: Configura automaticamente header di sicurezza di livello enterprise (CSP, XSS Protection, Frameguard) e gestisce la cache a lungo termine degli asset.
-   - `_redirects`: Pronto per inserire reindirizzamenti personalizzati.
+## ☁️ Cloudflare Pages Deploy Configuration
 
-
-## Note privacy
-
-Il sito contiene link esterni a Instagram e Facebook e usa Google Fonts. Non include form, analytics, mappe embed o script di tracciamento.
+*   **Framework preset:** `None`
+*   **Build command:** `npm run build`
+*   **Build output directory:** `dist`
+*   **Environment Variables (Optional):** Define `SITE_URL` (e.g., `https://yourdomain.com`) to automatically rewrite placeholder URLs during compile!
